@@ -115,6 +115,9 @@ export function createLists({edit, select, context}) {
       row.setAttribute('aria-current',String(selectedId === member.id));
       const copy = element('span','row-copy');
       const name = element('span','person-name');
+      const seat = element('bdi','roster-seat',String(roster.indexOf(member)+1));
+      seat.setAttribute('aria-hidden','true');
+      name.append(seat);
       name.append(element('bdi','row-title',member.name));
       if (member.status === 'away') name.append(element('span','away',t('away')));
       else if (member.id === 'gm') name.append(element('span','manager',t('manager')));
@@ -133,7 +136,7 @@ export function createLists({edit, select, context}) {
       copy.append(work);
       row.append(avatar(member),copy,icon('more'));
       return row;
-    },m => JSON.stringify([locale,m.name,m.role,m.id === selectedId,m.status,m.color,m.hat,tasks.get(m.id)]));
+    },m => JSON.stringify([locale,roster.indexOf(m),m.name,m.role,m.id === selectedId,m.status,m.color,m.hat,tasks.get(m.id)]));
   }
   function renderTasks(project,members) {
     const selected = filter.value;

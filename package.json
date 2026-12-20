@@ -1,6 +1,6 @@
 {
   "name": "company-board",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A local project workspace with an interactive studio, task reviews and a bilingual team conversation.",
   "type": "module",

@@ -1,9 +1,9 @@
 .cb-floor,.cb-names,.cb-flat {position:absolute;inset:0}
 .cb-floor,.cb-names {overflow:hidden}
-.cb-names {pointer-events:none;user-select:none}
+.cb-names {pointer-events:none;user-select:none;font:600 .82rem/1.5 system-ui,sans-serif}
 .cb-name {position:absolute;transform:translate(-50%,0);box-sizing:border-box;display:block;
   background:#101b33ec;color:#fff;border:1px solid #506586;border-radius:8px;
-  font:600 .82rem/1.5 system-ui,sans-serif;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;
+  font:inherit;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;
   padding-inline:8px;box-shadow:0 2px 5px #080d223b}
 .cb-name[hidden],.cb-flat[hidden],.cb-names[hidden],.cb-floor[hidden] {display:none}
 .cb-name.cb-lead {color:#ffde89;border-color:#ca9d3e}
@@ -13,4 +13,10 @@
 .cb-flat-title {font-weight:600;margin:0 0 16px}
 .cb-flat .cb-desk {min-height:48px;height:auto;white-space:normal;overflow-wrap:anywhere;flex-shrink:0;
   padding:8px 16px;text-align:start;color:#edf5ff;border:1px solid #42577b;border-radius:8px;background:#1d2b46}
-@media(max-width:600px){.cb-name{font-size:.75rem}}
+.cb-name.cb-seat {padding-inline:0;min-width:24px;text-align:center;font-variant-numeric:tabular-nums}
+.cb-tight .cb-seat {line-height:1;transform:translate(-50%,-2px)}
+.roster-seat {display:none}
+#workspace:has(.cb-names:not([hidden]) .cb-seat:not([hidden])) .roster-seat {
+  display:inline-block;flex:none;min-width:24px;text-align:center;font:600 .82rem/1.5 system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;color:#fff;border:1px solid #506586;border-radius:8px;background:#101b33}
+@media(max-width:600px){.cb-names{font-size:.75rem}}

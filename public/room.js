@@ -46,6 +46,31 @@ function numbers(text) {
   });
 }
 
+// Reference seats use the current Team order. A temporarily hidden desk must
+// never reassign another person's number, even while the table is moving.
+export function seatLabels(members,points,width,height,measure,lineHeight) {
+  const names=members.map(member=>numbers(member.name).trim());
+  const first=names.map(name=>name.split(/\s+/u,1)[0]);
+  const visible=points.filter(p=>p.visible && members.some(m=>m.id===p.id));
+  return visible.map(({id,x,y})=>{
+    const index=members.findIndex(m=>m.id===id);
+    const neighbors=visible.filter(p=>p.id!==id && Math.abs(p.y-y)<lineHeight);
+    const space=Math.min(width/Math.max(2,Math.ceil(Math.sqrt(members.length))),...neighbors.map(p=>Math.abs(p.x-x)));
+    const available=Math.min(152,space-8);
+    // A numeric nickname must not look like somebody else's seat.
+    const fits=name=>!/^\d+$/.test(name) && Math.ceil(measure(name))+18<=available;
+    const whole=names[index], short=first[index];
+    const full=names.indexOf(whole)===names.lastIndexOf(whole) && fits(whole);
+    const brief=first.indexOf(short)===first.lastIndexOf(short) && fits(short);
+    const numbered=!full && !brief;
+    const text=full?whole:brief?short:String(index+1);
+    const size=numbered?Math.max(24,Math.ceil(measure(text))+4):available;
+    const left=Math.max(size/2,Math.min(width-size/2,x));
+    const top=Math.max(0,Math.min(y,height-lineHeight));
+    return {id,text,numbered,width:size,left,top};
+  });
+}
+
 export function mountRoom({container,onSelect,onPair,onPreview}) {
   const stylesheet = document.createElement('link');
   stylesheet.rel='stylesheet';
@@ -60,30 +85,32 @@ export function mountRoom({container,onSelect,onPair,onPreview}) {
   const names = new Map();
   let scene, ctx, positions=[], failed=false, disposed=false, visible=true;
   let roomId, lastDone = new Set(), firstFrame=true;
+  const probe=document.createElement('canvas').getContext('2d');
   function showNames(points=positions) {
     positions=points;
-    if (!ctx || !positions.length) return;
+    if (!ctx) return;
     const width=labels.clientWidth, height=labels.clientHeight;
-    const members = ctx.project.members.filter(m=>m.status!=='archived');
-    const active = new Set();
-    for (const {id,x,y,visible} of positions) {
-      const member=members.find(m=>m.id===id);
-      if (!member || !visible) continue;
+    const members=ctx.project.members.filter(m=>m.status!=='archived');
+    const font=getComputedStyle(labels);
+    if (probe) probe.font=font.fontWeight+' '+font.fontSize+' '+font.fontFamily;
+    const measure=name=>probe?probe.measureText(name).width:name.length*parseFloat(font.fontSize);
+    const lineHeight=Math.ceil(parseFloat(font.lineHeight)||parseFloat(font.fontSize)*1.5)+2;
+    labels.classList.toggle('cb-tight',height<360 && members.length>16);
+    const seats=seatLabels(members,positions,width,height,measure,lineHeight);
+    const active=new Set();
+    for (const {id,text,numbered,width:size,left,top} of seats) {
       active.add(id);
       if(!names.has(id)) names.set(id,node('span','cb-name',labels));
       const label=names.get(id);
-      const name = numbers(member.name);
-      if (label.textContent!==name) label.textContent=name;
+      if (label.textContent!==text) label.textContent=text;
       label.dir='auto';
+      label.classList.toggle('cb-seat',numbered);
       label.classList.toggle('cb-lead',id==='gm');
       label.classList.toggle('cb-chosen',id===ctx.selectedId);
-      const neighbors=positions.filter(p=>p.id!==id && p.visible && Math.abs(p.y-y)<32);
-      const space=Math.min(width/Math.max(2,Math.ceil(Math.sqrt(members.length))),...neighbors.map(p=>Math.abs(p.x-x)));
-      const available=Math.min(152,space-8);
-      label.style.maxWidth=Math.max(0,available)+'px';
-      label.style.left=Math.max(available/2,Math.min(width-available/2,x))+'px';
-      label.style.top=Math.max(0,Math.min(y,height-24))+'px';
-      label.hidden=available<36 || height<120;
+      label.style.maxWidth=size+'px';
+      label.style.left=left+'px';
+      label.style.top=top+'px';
+      label.hidden=height<lineHeight || width<size;
     }
     for (const [id,label] of names) if (!active.has(id)) {
       label.remove();
@@ -145,6 +172,7 @@ export function mountRoom({container,onSelect,onPair,onPreview}) {
     const id = event.detail;
     scene?.setSpeech(id || null, id ? 0.6 : 0);
   }
+  stylesheet.addEventListener('load',()=>{ if(!disposed) showNames(); },{once:true});
   motion.addEventListener('change',render);
   window.addEventListener('board:speaker',speaking);
   import('./vendor/three.module.js').then(THREE=>{

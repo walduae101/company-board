@@ -19,7 +19,7 @@ node server.mjs
 Open [127.0.0.1:4848](http://127.0.0.1:4848/). The first run opens a sample photo exhibition. No install, build step or API key is needed. Stop with Ctrl+C in the server terminal.
 
 1. Open the project name and create a blank project, or use the operations, research or events template. Set the goal and company name.
-2. Choose **Team** to edit roles, names, colors, hats and voices. Add a task and select one person to own it. The room resizes with the team. A list is available if WebGL cannot start.
+2. Choose **Team** to edit roles, names, colors, hats and voices. Add a task and select one person to own it. The room resizes with the team. If names would be cut off or confused, desks display seat numbers that match the Team list. A list is available if WebGL cannot start.
 3. Open **Chat** and ask about a task by its full title. Turn a message into a task when it needs follow-up. In **Decisions**, record alternatives, a recommendation and the owner's answer.
 4. Attach evidence when submitting work for review. The owner checks it and decides whether to approve it. Only approved tasks count toward completion.
 

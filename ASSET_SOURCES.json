@@ -6,16 +6,17 @@
       "files": [
         "public/index.html",
         "public/room.js",
+        "public/room.css",
         "public/studio3d.js",
         "public/dj.js",
         "public/ui-lists.js"
       ],
       "source": "Original procedural geometry, interface symbols and CSS artwork included in this project",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "Company Board contributors",
       "license": "MIT",
       "notice": "LICENSE",
-      "changes": "Adapted for dynamic project rosters and bilingual layouts.",
+      "changes": "Adapted for dynamic teams, bilingual layouts and compact seat numbers.",
       "credit": "Retain the copyright and permission notice."
     },
     {
