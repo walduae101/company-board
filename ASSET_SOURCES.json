@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "name": "Studio and team illustrations",
+      "files": [
+        "public/index.html",
+        "public/room.js",
+        "public/studio3d.js",
+        "public/dj.js",
+        "public/ui-lists.js"
+      ],
+      "source": "Original procedural geometry, interface symbols and CSS artwork included in this project",
+      "version": "1.0.0",
+      "author": "Company Board contributors",
+      "license": "MIT",
+      "notice": "LICENSE",
+      "changes": "Adapted for dynamic project rosters and bilingual layouts.",
+      "credit": "Retain the copyright and permission notice."
+    },
+    {
+      "name": "Three.js",
+      "version": "r160",
+      "source": "https://github.com/mrdoob/three.js/tree/r160",
+      "author": "Three.js authors",
+      "license": "MIT",
+      "notice": "public/vendor/three.LICENSE.txt",
+      "changes": "Bundled ES module, no CDN.",
+      "credit": "Retain the Three.js copyright and permission notice.",
+      "files": [
+        "public/vendor/three.module.js"
+      ],
+      "sha256": "76dea8151bc9352aef3528b4262e249b2604f62543828328db978d060d61a495"
+    },
+    {
+      "name": "English sample project",
+      "version": "1.0.0",
+      "source": "Local screenshot of the included example with sample data",
+      "author": "Company Board contributors",
+      "license": "MIT",
+      "notice": "LICENSE",
+      "credit": "Retain project notices.",
+      "changes": "Unedited screenshot.",
+      "files": [
+        "docs/studio.png"
+      ],
+      "sha256": "9b48fb7daa0972193c4bec5982338c46fc472b8e8d7ebb4b45d3657755191b53"
+    },
+    {
+      "name": "Arabic sample project",
+      "version": "1.0.0",
+      "source": "Local screenshot of the included example with sample data",
+      "author": "Company Board contributors",
+      "license": "MIT",
+      "notice": "LICENSE",
+      "credit": "Retain project notices.",
+      "changes": "Unedited screenshot.",
+      "files": [
+        "docs/studio-ar.png"
+      ],
+      "sha256": "8dfdab117afe15f54d6f0f107fad06bd431d0211499d61a21abf77a59f01b892"
+    },
+    {
+      "name": "سكة الفريج",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-01.mp3"
+      ],
+      "sha256": "f140523c30e35852948063fd8326f586bc6789c4c65696f4c4b585b0f43c7c44"
+    },
+    {
+      "name": "دلة ونجوم",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-02.mp3"
+      ],
+      "sha256": "e0356980d5741c28c7b0f35e403686231fbd184db3496ac85ea70b55303c8522"
+    },
+    {
+      "name": "رمل وموج",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-03.mp3"
+      ],
+      "sha256": "308c93bc94ecc7039f135d45cb96535abd3dc219a158cfe2f91766772900cb0b"
+    },
+    {
+      "name": "لفّة السيف",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-04.mp3"
+      ],
+      "sha256": "16d3f147b38641afd91eb1ef3a8f092c34eff723d3690e4480b71ac54f5faaea"
+    },
+    {
+      "name": "برق الربع",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-05.mp3"
+      ],
+      "sha256": "5de667c9072e5139c33341c1d79e1648a288c420d854faac53ab7c39e00fe7be"
+    },
+    {
+      "name": "ورد الخزامى",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-06.mp3"
+      ],
+      "sha256": "f41a2287c76a8a6675fd6c2b2aec8ef61ff25bd92525b89f7a1ed4fd34826f28"
+    },
+    {
+      "name": "نبض المجلس",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-07.mp3"
+      ],
+      "sha256": "239345894661935a3d1e65ba03edbed44308fcd952cd90eca69b11240f9ead56"
+    },
+    {
+      "name": "ليل جميرا",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-08.mp3"
+      ],
+      "sha256": "7061ec40edc2360b71d141e20ed6ac0ac451aaf5eb585acec4799c224bd387e1"
+    },
+    {
+      "name": "كلنا فزعة",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-09.mp3"
+      ],
+      "sha256": "6c84c17c75c01302b0ed7a8b9f4086623af014c4d71c6465500d6adbbdf338a0"
+    },
+    {
+      "name": "درب العودة",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-10.mp3"
+      ],
+      "sha256": "502c444ba3d1189de2111e5e0408aead5157051572f98dc5d58b46aa84ff4d95"
+    },
+    {
+      "name": "مرسى الليل",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-11.mp3"
+      ],
+      "sha256": "4145b9ab857024e27323a228e701d316ab878d68b45626707183b4623d50b84c"
+    },
+    {
+      "name": "أول المساء",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-12.mp3"
+      ],
+      "sha256": "c164d2fcf5d3ca0407c6a07ebcd8081321829fed8b83964271862518360e6de6"
+    },
+    {
+      "name": "فنجان ثاني",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-13.mp3"
+      ],
+      "sha256": "77f787cfc03a4d7fe488f197ec01cd2f8c28c478f790ae30f6c69b0a81f4a386"
+    },
+    {
+      "name": "جولة الكورنيش",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-14.mp3"
+      ],
+      "sha256": "7873f67d349b2d6df0fdf6191fb3261e0972340785bce2a862eef7b8f944063c"
+    },
+    {
+      "name": "عقب الرعد",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-15.mp3"
+      ],
+      "sha256": "eda9e8969cad157773669d3b62d0bf03e48e778aba2dd6b7ef0599ed80cdcf0b"
+    },
+    {
+      "name": "ضو السمر",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-16.mp3"
+      ],
+      "sha256": "c68d7812ebd2e9b2a63ffe8b212ae790eec18454f1ff93e06138cb904bb8cb77"
+    },
+    {
+      "name": "ساحة اللعب",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-17.mp3"
+      ],
+      "sha256": "1169eda590c47a18632d7ff259bf8563f716bd5ec442ae4197a3bec0770e310b"
+    },
+    {
+      "name": "سوالف بحر",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-18.mp3"
+      ],
+      "sha256": "16d91991d0fa53a597bd48835cc590bcf15fa7030939c7a448568943efda3efb"
+    },
+    {
+      "name": "لفة الفوز",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-19.mp3"
+      ],
+      "sha256": "5813279cd1f4883a1ad4056b4e1f24e9d1ed26b922f020ceb4ccb3c6ec9ed532"
+    },
+    {
+      "name": "آخر السهرة",
+      "version": "Original MP3",
+      "source": "https://suno.com/",
+      "author": "Company Board soundtrack, created with Suno",
+      "license": "LicenseRef-Company-Board-Soundtrack",
+      "notice": "public/music/LICENSE.md",
+      "credit": "Keep attribution and credits with the board. No standalone distribution or sale.",
+      "changes": "Original audio and embedded artwork preserved.",
+      "files": [
+        "public/music/track-20.mp3"
+      ],
+      "sha256": "0a4863920cb56f2f70bbf3e7264a1c8f003588b6cc54f19d169910a19ea0a6ca"
+    }
+  ]
+}

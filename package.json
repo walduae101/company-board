@@ -1,0 +1,19 @@
+{
+  "name": "company-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local project workspace with an interactive studio, task reviews and a bilingual team conversation.",
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/verify.mjs",
+    "board": "node board.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/walduae101/company-board.git"
+  }
+}

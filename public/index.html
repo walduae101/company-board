@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b101c">
+  <title>Company Board</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-projects" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></symbol>
+    <symbol id="i-studio" viewBox="0 0 24 24"><path d="M12 2 2.5 7.5v9L12 22l9.5-5.5v-9L12 2Zm0 20v-9.5m-9.5-5 9.5 5 9.5-5M7 5l9.5 5.1"/></symbol>
+    <symbol id="i-tasks" viewBox="0 0 24 24"><path d="m2 5 2 2 3-4m4 2h10M2 13l2 2 3-4m4 2h10m-10 7h10m-18 0h2"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="4"/><path d="M2 20v-1a7 5 0 0 1 14 0v1m0-16a4 4 0 0 1 0 7.5m2 3Q22 16 22 20"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7 18H6a3.5 3.5 0 0 1-3.5-3.5v-7A3.5 3.5 0 0 1 6 4h12a3.5 3.5 0 0 1 3.5 3.5v7A3.5 3.5 0 0 1 18 18h-6l-5 3.5V18ZM7 9h10m-10 4h6"/></symbol>
+    <symbol id="i-decisions" viewBox="0 0 24 24"><path d="M4 20v-4a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v4M12 12V4m-3 3 3-3 3 3M1.5 18l2.5 2.5L6.5 18m11 0 2.5 2.5 2.5-2.5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M10 2h4l.7 2.4 2 .9 2.4-1 2.4 3.6-1.7 1.9.3 2.4 1.8 1.6-1.6 4-2.6-.1-1.9 1.4-.5 2.5h-6l-.6-2.4-2-1.3-2.5.3-2-4 1.8-1.8.2-2.5-1.8-1.8 2.4-3.8 2.5 1 2-.9Z"/><circle cx="12" cy="12" r="3.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m3 21 1-5 13-13q1-1 2 0l2 2q1 1 0 2L8 20ZM14 6l4 4"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-capture" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="17" rx="3"/><path d="M9 4V2h6v2m-7 8h8m-4-4v8"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-14 5h4"/></symbol>
+    <symbol id="i-add-member" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a7 6 0 0 1 14 0v1m3-13v6m-3-3h6"/></symbol>
+  </svg>
+  <header class="masthead">
+    <h1 dir="ltr" class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path fill="currentColor" d="M5 11a8 8 0 0 1 8-8h14a8 8 0 0 1 8 8v5h-7v-3a3 3 0 0 0-3-3H15a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-3h7v5a8 8 0 0 1-8 8H13a8 8 0 0 1-8-8Z"/>
+        <path fill="currentColor" d="M16 15h5v10h-5zm9 2h12v6H25z"/>
+      </svg>
+      <span>Company Board</span>
+    </h1>
+    <button id="projects" class="project-picker" type="button" data-label="projects" disabled>
+      <span><bdi id="company"></bdi><bdi id="project-name"></bdi></span>
+      <svg class="icon" aria-hidden="true"><use href="#i-projects"/></svg>
+    </button>
+    <span id="connection" role="status" data-status="connecting"><span id="connection-label">Connecting</span></span>
+    <nav class="utilities" aria-label="Workspace settings" data-label="utilities">
+      <div id="dj-mount" class="mount"></div>
+      <div id="voice-mount" class="mount"></div>
+      <button id="language" type="button" class="text-button" lang="ar" disabled>العربية</button>
+      <button id="settings" type="button" class="icon-button" data-label="settings" disabled><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg></button>
+    </nav>
+  </header>
+  <main id="workspace" class="workspace" data-view="studio" data-side="team" data-pane="studio" aria-busy="true">
+    <div class="tools">
+      <nav id="views" class="view-switch" data-label="views">
+        <button type="button" data-pane="studio" data-label="studio" aria-pressed="true" aria-controls="studio">
+          <svg class="icon" aria-hidden="true"><use href="#i-studio"/></svg><span data-t="studio">Studio</span>
+        </button>
+        <button type="button" data-pane="tasks" data-label="tasks" aria-pressed="false" aria-controls="tasks">
+          <svg class="icon" aria-hidden="true"><use href="#i-tasks"/></svg><span data-t="tasks">Tasks</span>
+        </button>
+      </nav>
+      <div class="completion">
+        <span id="completed"></span>
+        <progress id="progress" value="0" max="1" data-label="completed"></progress>
+      </div>
+      <button type="button" id="new-task" class="primary" data-label="newTask" disabled>
+        <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span data-t="newTask">New task</span>
+      </button>
+    </div>
+    <nav class="side-nav" data-label="collaboration">
+      <button type="button" data-pane="team" data-label="team" aria-pressed="true" aria-controls="team">
+        <svg class="icon" aria-hidden="true"><use href="#i-team"/></svg><span data-t="team">Team</span>
+      </button>
+      <button type="button" data-pane="chat" data-label="chat" aria-pressed="false" aria-controls="chat">
+        <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span data-t="chat">Chat</span><span class="notice" id="unread" hidden></span>
+      </button>
+      <button type="button" data-pane="decisions" data-label="decisions" aria-pressed="false" aria-controls="decisions">
+        <svg class="icon" aria-hidden="true"><use href="#i-decisions"/></svg><span data-t="decisions">Decisions</span><span class="notice" id="pending" hidden></span>
+      </button>
+    </nav>
+    <section id="studio" data-label="studio">
+      <div id="room-host" class="room-host"></div>
+      <div id="loading" role="status"><p data-t="opening">Opening your workspace…</p></div>
+    </section>
+    <section id="tasks" class="panel" data-label="tasks" hidden>
+      <div class="panel-head">
+        <h2 id="task-count"></h2>
+        <select id="filter" data-label="filter"></select>
+      </div>
+      <div class="scroll" id="task-list"></div>
+    </section>
+    <aside id="team" class="rail panel" data-label="team">
+      <div class="panel-head">
+        <h2 id="team-count"></h2>
+        <button type="button" class="text-button" id="new-member" disabled><svg class="icon" aria-hidden="true"><use href="#i-add-member"/></svg><span data-t="addMember">Add member</span></button>
+      </div>
+      <div class="scroll" id="team-list"></div>
+      <button type="button" id="project-summary" class="summary" data-label="editProject" disabled>
+        <span><strong id="project-label"></strong><bdi id="project-goal"></bdi></span>
+        <svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>
+      </button>
+    </aside>
+    <aside id="chat" class="rail panel" data-label="chat" hidden>
+      <div class="panel-head"><h2 data-t="messages">Messages</h2><button id="latest" type="button" class="text-button" hidden><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg><span data-t="latest">Latest</span></button></div>
+      <div class="scroll" id="message-list" tabindex="0" role="log" data-label="messages"></div>
+    </aside>
+    <aside id="decisions" class="rail panel" data-label="decisions" hidden>
+      <div class="panel-head"><h2 id="decision-count"></h2><button id="ask" type="button" class="text-button" disabled><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span data-t="ask">Ask a question</span></button></div>
+      <div class="scroll" id="question-list"></div>
+    </aside>
+    <form id="composer" class="composer">
+      <div class="composer-row">
+        <svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg>
+        <textarea id="message" dir="auto" rows="1" maxlength="4000" data-label="compose" required disabled></textarea>
+        <div class="composer-actions">
+          <div id="composer-mic" class="mount"></div>
+          <button class="primary icon-button" id="send" type="submit" data-label="send" disabled><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button>
+        </div>
+      </div>
+      <div class="composer-state">
+        <span id="project-mode"></span>
+        <span role="status" id="notice"></span>
+      </div>
+    </form>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title">
+    <form id="edit-form">
+      <div class="dialog-head">
+        <h2 id="editor-title"></h2>
+        <button type="button" class="icon-button" data-label="close" id="close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div id="fields" class="scroll"></div>
+      <div class="dialog-foot">
+        <p id="form-status" role="alert" hidden></p>
+        <div id="actions"></div>
+      </div>
+    </form>
+  </dialog>
+  <noscript>Company Board requires JavaScript. يتطلب تشغيل اللوحة تفعيل JavaScript.</noscript>
+</body>
+</html>

@@ -1,0 +1,145 @@
+{
+  "credit": "Company Board soundtrack, created with Suno",
+  "tracks": [
+    {
+      "id": "track-01",
+      "title": "سكة الفريج",
+      "duration": 188.4,
+      "size": 4683044,
+      "sha256": "f140523c30e35852948063fd8326f586bc6789c4c65696f4c4b585b0f43c7c44"
+    },
+    {
+      "id": "track-02",
+      "title": "دلة ونجوم",
+      "duration": 81.6,
+      "size": 2061746,
+      "sha256": "e0356980d5741c28c7b0f35e403686231fbd184db3496ac85ea70b55303c8522"
+    },
+    {
+      "id": "track-03",
+      "title": "رمل وموج",
+      "duration": 71.2,
+      "size": 1773486,
+      "sha256": "308c93bc94ecc7039f135d45cb96535abd3dc219a158cfe2f91766772900cb0b"
+    },
+    {
+      "id": "track-04",
+      "title": "لفّة السيف",
+      "duration": 150.76,
+      "size": 3818268,
+      "sha256": "16d3f147b38641afd91eb1ef3a8f092c34eff723d3690e4480b71ac54f5faaea"
+    },
+    {
+      "id": "track-05",
+      "title": "برق الربع",
+      "duration": 156.96,
+      "size": 3896234,
+      "sha256": "5de667c9072e5139c33341c1d79e1648a288c420d854faac53ab7c39e00fe7be"
+    },
+    {
+      "id": "track-06",
+      "title": "ورد الخزامى",
+      "duration": 101.76,
+      "size": 2491424,
+      "sha256": "f41a2287c76a8a6675fd6c2b2aec8ef61ff25bd92525b89f7a1ed4fd34826f28"
+    },
+    {
+      "id": "track-07",
+      "title": "نبض المجلس",
+      "duration": 87.52,
+      "size": 2124762,
+      "sha256": "239345894661935a3d1e65ba03edbed44308fcd952cd90eca69b11240f9ead56"
+    },
+    {
+      "id": "track-08",
+      "title": "ليل جميرا",
+      "duration": 199.32,
+      "size": 4932475,
+      "sha256": "7061ec40edc2360b71d141e20ed6ac0ac451aaf5eb585acec4799c224bd387e1"
+    },
+    {
+      "id": "track-09",
+      "title": "كلنا فزعة",
+      "duration": 60.56,
+      "size": 1450839,
+      "sha256": "6c84c17c75c01302b0ed7a8b9f4086623af014c4d71c6465500d6adbbdf338a0"
+    },
+    {
+      "id": "track-10",
+      "title": "درب العودة",
+      "duration": 177.32,
+      "size": 4215778,
+      "sha256": "502c444ba3d1189de2111e5e0408aead5157051572f98dc5d58b46aa84ff4d95"
+    },
+    {
+      "id": "track-11",
+      "title": "مرسى الليل",
+      "duration": 107,
+      "size": 2688715,
+      "sha256": "4145b9ab857024e27323a228e701d316ab878d68b45626707183b4623d50b84c"
+    },
+    {
+      "id": "track-12",
+      "title": "أول المساء",
+      "duration": 172.4,
+      "size": 4255457,
+      "sha256": "c164d2fcf5d3ca0407c6a07ebcd8081321829fed8b83964271862518360e6de6"
+    },
+    {
+      "id": "track-13",
+      "title": "فنجان ثاني",
+      "duration": 101.32,
+      "size": 2559888,
+      "sha256": "77f787cfc03a4d7fe488f197ec01cd2f8c28c478f790ae30f6c69b0a81f4a386"
+    },
+    {
+      "id": "track-14",
+      "title": "جولة الكورنيش",
+      "duration": 154.4,
+      "size": 3864586,
+      "sha256": "7873f67d349b2d6df0fdf6191fb3261e0972340785bce2a862eef7b8f944063c"
+    },
+    {
+      "id": "track-15",
+      "title": "عقب الرعد",
+      "duration": 171.76,
+      "size": 4266656,
+      "sha256": "eda9e8969cad157773669d3b62d0bf03e48e778aba2dd6b7ef0599ed80cdcf0b"
+    },
+    {
+      "id": "track-16",
+      "title": "ضو السمر",
+      "duration": 107.2,
+      "size": 2613701,
+      "sha256": "c68d7812ebd2e9b2a63ffe8b212ae790eec18454f1ff93e06138cb904bb8cb77"
+    },
+    {
+      "id": "track-17",
+      "title": "ساحة اللعب",
+      "duration": 30,
+      "size": 730320,
+      "sha256": "1169eda590c47a18632d7ff259bf8563f716bd5ec442ae4197a3bec0770e310b"
+    },
+    {
+      "id": "track-18",
+      "title": "سوالف بحر",
+      "duration": 253.12,
+      "size": 6049214,
+      "sha256": "16d91991d0fa53a597bd48835cc590bcf15fa7030939c7a448568943efda3efb"
+    },
+    {
+      "id": "track-19",
+      "title": "لفة الفوز",
+      "duration": 81.12,
+      "size": 2104696,
+      "sha256": "5813279cd1f4883a1ad4056b4e1f24e9d1ed26b922f020ceb4ccb3c6ec9ed532"
+    },
+    {
+      "id": "track-20",
+      "title": "آخر السهرة",
+      "duration": 174.92,
+      "size": 4380101,
+      "sha256": "0a4863920cb56f2f70bbf3e7264a1c8f003588b6cc54f19d169910a19ea0a6ca"
+    }
+  ]
+}
